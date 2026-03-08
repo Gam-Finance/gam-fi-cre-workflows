@@ -1,0 +1,23 @@
+{
+    "name": "PBCM_Debug",
+    "version": "1.0.0",
+    "description": "Debug Globals",
+    "wasmBinaryPath": "./build/debug_globals.wasm",
+    "triggers": {
+        "periodicCheck": {
+            "type": "cron",
+            "network": "ethereum-testnet-sepolia-base-1",
+            "config": {
+                "schedule": "0 * * * *"
+            }
+        }
+    },
+    "don": {
+        "network": "ethereum-testnet-sepolia-base-1",
+        "clusterId": "cre-alpha-testnet-1",
+        "requiredNodes": 1,
+        "consensus": "median",
+        "secrets": {}
+    },
+    "capabilities": {}
+}

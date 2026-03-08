@@ -1,0 +1,50 @@
+# ==========================================================================
+# CRE PROJECT SETTINGS FILE
+# ==========================================================================
+local-simulation:
+  rpcs:
+    - chain-name: ethereum-testnet-sepolia-arbitrum-1
+      chain-id: 3478487238524512106
+      url: https://arb-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U
+    - chain-name: ethereum-testnet-sepolia-base-1
+      chain-id: 10344971235874465080
+      url: https://base-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U
+  secrets:
+    - name: SWARM_HMAC_SECRET
+      env: SWARM_HMAC_SECRET
+
+event-resolution-local:
+  rpcs:
+    - chain-name: ethereum-testnet-sepolia-arbitrum-1
+      chain-id: 3478487238524512106
+      url: https://arb-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U
+    - chain-name: ethereum-testnet-sepolia-base-1
+      chain-id: 10344971235874465080
+      url: https://base-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U
+  secrets:
+    - name: SWARM_HMAC_SECRET
+      env: SWARM_HMAC_SECRET
+
+health-monitor-local:
+  rpcs:
+    - chain-name: ethereum-testnet-sepolia-arbitrum-1
+      chain-id: 3478487238524512106
+      url: https://arb-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U
+    - chain-name: ethereum-testnet-sepolia-base-1
+      chain-id: 10344971235874465080
+      url: https://base-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U
+  secrets:
+    - name: SWARM_HMAC_SECRET
+      env: SWARM_HMAC_SECRET
+
+liquidator-local:
+  rpcs:
+    - chain-name: ethereum-testnet-sepolia-arbitrum-1
+      chain-id: 3478487238524512106
+      url: https://arb-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U
+    - chain-name: ethereum-testnet-sepolia-base-1
+      chain-id: 10344971235874465080
+      url: https://base-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U
+  secrets:
+    - name: SWARM_HMAC_SECRET
+      env: SWARM_HMAC_SECRET

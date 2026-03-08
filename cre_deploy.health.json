@@ -1,0 +1,38 @@
+{
+    "name": "PBCM_Health_Monitor",
+    "version": "1.0.0",
+    "description": "Prediction Box Periodic Health Monitoring",
+    "wasmBinaryPath": "./build/health.wasm",
+    "triggers": {
+        "periodicCheck": {
+            "type": "cron",
+            "network": "ethereum-testnet-sepolia-base-1",
+            "config": {
+                "schedule": "0 * * * *"
+            }
+        }
+    },
+    "don": {
+        "network": "ethereum-testnet-sepolia-arbitrum-1",
+        "clusterId": "cre-alpha-testnet-1",
+        "requiredNodes": 4,
+        "consensus": "median",
+        "secrets": {
+            "vaultDON": "dkg-secret-vault-1"
+        }
+    },
+    "capabilities": {
+        "http": {
+            "timeoutMs": 35000,
+            "allowlist": [
+                "http://localhost:8000/evaluate"
+            ]
+        },
+        "evm": {
+            "allowedChains": [
+                421614,
+                84532
+            ]
+        }
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "name": "PBCM_Liquidator",
+    "version": "1.0.0",
+    "description": "Prediction Box Automated Liquidation Engine",
+    "wasmBinaryPath": "./build/liquidator.wasm",
+    "triggers": {
+        "liquidationEvents": {
+            "type": "evm-log",
+            "network": "ethereum-testnet-sepolia-base-1",
+            "config": {
+                "address": "0xe9050534f74b2d1a1e1a5c3157f8d20c764be6dc",
+                "abi": "event LiquidationTriggered(uint256 indexed vaultId)",
+                "topic0": "0xa073183e356b5f886e3feebe34c6a82eb7e006563eae1efaac67addeaa34b45d"
+            }
+        }
+    },
+    "don": {
+        "network": "ethereum-testnet-sepolia-arbitrum-1",
+        "clusterId": "cre-alpha-testnet-1",
+        "requiredNodes": 4,
+        "consensus": "median",
+        "secrets": {
+            "vaultDON": "dkg-secret-vault-1"
+        }
+    },
+    "capabilities": {
+        "http": {
+            "timeoutMs": 35000,
+            "allowlist": [
+                "https://clob.polymarket.com/book"
+            ]
+        },
+        "evm": {
+            "allowedChains": [
+                421614,
+                84532
+            ]
+        }
+    }
+}

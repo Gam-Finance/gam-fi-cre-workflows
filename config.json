@@ -1,0 +1,16 @@
+{
+    "name": "pbcm-valuation-workflow",
+    "version": "1.0.0",
+    "description": "Prediction Box Valuation & Liquidation Workflow",
+    "trigger": {
+        "type": "evm-log",
+        "config": {
+            "address": "0x0000000000000000000000000000000000000000",
+            "topic0": "0x..."
+        }
+    },
+    "runtime": {
+        "nodeCount": 4,
+        "consensusThreshold": 3
+    }
+}

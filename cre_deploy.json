@@ -1,0 +1,41 @@
+{
+    "name": "PBCM_Risk_Valuation",
+    "version": "1.0.0",
+    "description": "Prediction Box Dynamic Collateral Engine via AI Swarm",
+    "wasmBinaryPath": "./build/valuation.wasm",
+    "triggers": {
+        "collateralDepositEvents": {
+            "type": "evm-log",
+            "network": "ethereum-testnet-sepolia-base-1",
+            "config": {
+                "address": "0xe9050534f74b2d1a1e1a5c3157f8d20c764be6dc",
+                "abi": "event CollateralDeposited(uint256 indexed vaultId, address indexed owner, uint256 conditionId, uint256 outcomeIndex, uint256 amount, uint64 hubChainSelector, uint256 requestedLTV)",
+                "topic0": "0x70cf0ca1a874b811c451bb766bb709c4028b0096b95194b07f93f0a6ced2fef7"
+            }
+        }
+    },
+    "don": {
+        "network": "ethereum-testnet-sepolia-arbitrum-1",
+        "clusterId": "cre-alpha-testnet-1",
+        "requiredNodes": 4,
+        "consensus": "median",
+        "secrets": {
+            "vaultDON": "dkg-secret-vault-1"
+        }
+    },
+    "capabilities": {
+        "http": {
+            "timeoutMs": 35000,
+            "allowlist": [
+                "http://localhost:8000/evaluate",
+                "https://ai-swarm.pbcm.app/evaluate"
+            ]
+        },
+        "evm": {
+            "allowedChains": [
+                421614,
+                84532
+            ]
+        }
+    }
+}

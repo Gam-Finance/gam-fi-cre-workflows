@@ -1,0 +1,81 @@
+# ==========================================================================
+# CRE WORKFLOW SETTINGS FILE
+# ==========================================================================
+staging-settings:
+  user-workflow:
+    workflow-name: "GAM-PBCM-Valuation-Staging"
+  workflow-artifacts:
+    workflow-path: "./src/valuation.ts"
+    config-path: "./cre_deploy.json"
+    secrets-path: "./secrets.yaml"
+
+production-settings:
+  user-workflow:
+    workflow-name: "GAM-PBCM-Valuation-Production"
+  workflow-artifacts:
+    workflow-path: "./src/valuation.ts"
+    config-path: "./cre_deploy.json"
+    secrets-path: "./secrets.yaml"
+
+local-simulation:
+  user-workflow:
+    workflow-name: "GAM-PBCM-Valuation-Local"
+  workflow-artifacts:
+    workflow-path: "./src/valuation.ts"
+    config-path: "./cre_deploy.json"
+    secrets-path: "./secrets.yaml"
+  networks:
+    ethereum-testnet-sepolia-arbitrum-1:
+      url: "https://arb-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U"
+    ethereum-testnet-sepolia-base-1:
+      url: "https://base-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U"
+
+event-resolution-local:
+  user-workflow:
+    workflow-name: "GAM-PBCM-Resolution-Local"
+  workflow-artifacts:
+    workflow-path: "./src/event-resolution.ts"
+    config-path: "./cre_deploy.resolution.json"
+    secrets-path: "./secrets.yaml"
+  networks:
+    ethereum-testnet-sepolia-arbitrum-1:
+      url: "https://arb-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U"
+    ethereum-testnet-sepolia-base-1:
+      url: "https://base-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U"
+
+health-monitor-local:
+  user-workflow:
+    workflow-name: "GAM-PBCM-Health-Local"
+  workflow-artifacts:
+    workflow-path: "./src/health-monitor.ts"
+    config-path: "./cre_deploy.health.json"
+    secrets-path: "./secrets.yaml"
+  networks:
+    ethereum-testnet-sepolia-arbitrum-1:
+      url: "https://arb-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U"
+    ethereum-testnet-sepolia-base-1:
+      url: "https://base-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U"
+
+liquidator-local:
+  user-workflow:
+    workflow-name: "GAM-PBCM-Liquidator-Local"
+  workflow-artifacts:
+    workflow-path: "./src/liquidator.ts"
+    config-path: "./cre_deploy.liquidator.json"
+    secrets-path: "./secrets.yaml"
+  networks:
+    ethereum-testnet-sepolia-arbitrum-1:
+      url: "https://arb-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U"
+    ethereum-testnet-sepolia-base-1:
+      url: "https://base-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U"
+
+debug-globals:
+  user-workflow:
+    workflow-name: "Debug-Globals"
+  workflow-artifacts:
+    workflow-path: "./src/debug_globals.ts"
+    config-path: "./cre_debug.json"
+    secrets-path: "./secrets.yaml"
+  networks:
+    ethereum-testnet-sepolia-base-1:
+      url: "https://base-sepolia.g.alchemy.com/v2/-QEpOdvj1-DLihFZcI92U"
